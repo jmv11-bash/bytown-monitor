@@ -1,0 +1,156 @@
+{"index": {"_index": "bytown-events"}}
+{"id": 0, "path": "/index.html", "status": 200, "bytes": 3776}
+{"index": {"_index": "bytown-events"}}
+{"id": 1, "path": "/api/devices", "status": 200, "bytes": 1721}
+{"index": {"_index": "bytown-events"}}
+{"id": 2, "path": "/api/alerts", "status": 404, "bytes": 4147}
+{"index": {"_index": "bytown-events"}}
+{"id": 3, "path": "/index.html", "status": 200, "bytes": 2520}
+{"index": {"_index": "bytown-events"}}
+{"id": 4, "path": "/api/alerts", "status": 200, "bytes": 1706}
+{"index": {"_index": "bytown-events"}}
+{"id": 5, "path": "/api/devices", "status": 404, "bytes": 1066}
+{"index": {"_index": "bytown-events"}}
+{"id": 6, "path": "/api/devices", "status": 301, "bytes": 1528}
+{"index": {"_index": "bytown-events"}}
+{"id": 7, "path": "/index.html", "status": 200, "bytes": 2044}
+{"index": {"_index": "bytown-events"}}
+{"id": 8, "path": "/index.html", "status": 404, "bytes": 3094}
+{"index": {"_index": "bytown-events"}}
+{"id": 9, "path": "/logout", "status": 301, "bytes": 1753}
+{"index": {"_index": "bytown-events"}}
+{"id": 10, "path": "/api/alerts", "status": 200, "bytes": 2548}
+{"index": {"_index": "bytown-events"}}
+{"id": 11, "path": "/api/devices", "status": 200, "bytes": 2907}
+{"index": {"_index": "bytown-events"}}
+{"id": 12, "path": "/api/alerts", "status": 200, "bytes": 3425}
+{"index": {"_index": "bytown-events"}}
+{"id": 13, "path": "/logout", "status": 200, "bytes": 4961}
+{"index": {"_index": "bytown-events"}}
+{"id": 14, "path": "/logout", "status": 301, "bytes": 2329}
+{"index": {"_index": "bytown-events"}}
+{"id": 15, "path": "/api/devices", "status": 301, "bytes": 2583}
+{"index": {"_index": "bytown-events"}}
+{"id": 16, "path": "/logout", "status": 200, "bytes": 2404}
+{"index": {"_index": "bytown-events"}}
+{"id": 17, "path": "/api/alerts", "status": 301, "bytes": 4202}
+{"index": {"_index": "bytown-events"}}
+{"id": 18, "path": "/index.html", "status": 200, "bytes": 1412}
+{"index": {"_index": "bytown-events"}}
+{"id": 19, "path": "/index.html", "status": 200, "bytes": 3679}
+{"index": {"_index": "bytown-events"}}
+{"id": 20, "path": "/index.html", "status": 200, "bytes": 4306}
+{"index": {"_index": "bytown-events"}}
+{"id": 21, "path": "/api/alerts", "status": 301, "bytes": 929}
+{"index": {"_index": "bytown-events"}}
+{"id": 22, "path": "/index.html", "status": 301, "bytes": 2225}
+{"index": {"_index": "bytown-events"}}
+{"id": 23, "path": "/logout", "status": 500, "bytes": 2882}
+{"index": {"_index": "bytown-events"}}
+{"id": 24, "path": "/logout", "status": 200, "bytes": 826}
+{"index": {"_index": "bytown-events"}}
+{"id": 25, "path": "/api/alerts", "status": 200, "bytes": 4012}
+{"index": {"_index": "bytown-events"}}
+{"id": 26, "path": "/index.html", "status": 200, "bytes": 745}
+{"index": {"_index": "bytown-events"}}
+{"id": 27, "path": "/index.html", "status": 404, "bytes": 858}
+{"index": {"_index": "bytown-events"}}
+{"id": 28, "path": "/logout", "status": 200, "bytes": 1770}
+{"index": {"_index": "bytown-events"}}
+{"id": 29, "path": "/api/alerts", "status": 500, "bytes": 4841}
+{"index": {"_index": "bytown-events"}}
+{"id": 30, "path": "/logout", "status": 404, "bytes": 4415}
+{"index": {"_index": "bytown-events"}}
+{"id": 31, "path": "/login", "status": 200, "bytes": 814}
+{"index": {"_index": "bytown-events"}}
+{"id": 32, "path": "/api/alerts", "status": 200, "bytes": 3415}
+{"index": {"_index": "bytown-events"}}
+{"id": 33, "path": "/index.html", "status": 200, "bytes": 3509}
+{"index": {"_index": "bytown-events"}}
+{"id": 34, "path": "/index.html", "status": 200, "bytes": 3351}
+{"index": {"_index": "bytown-events"}}
+{"id": 35, "path": "/api/devices", "status": 200, "bytes": 2849}
+{"index": {"_index": "bytown-events"}}
+{"id": 36, "path": "/api/devices", "status": 404, "bytes": 2569}
+{"index": {"_index": "bytown-events"}}
+{"id": 37, "path": "/index.html", "status": 200, "bytes": 4533}
+{"index": {"_index": "bytown-events"}}
+{"id": 38, "path": "/login", "status": 301, "bytes": 3570}
+{"index": {"_index": "bytown-events"}}
+{"id": 39, "path": "/index.html", "status": 500, "bytes": 1433}
+{"index": {"_index": "bytown-events"}}
+{"id": 40, "path": "/logout", "status": 404, "bytes": 3592}
+{"index": {"_index": "bytown-events"}}
+{"id": 41, "path": "/login", "status": 301, "bytes": 4656}
+{"index": {"_index": "bytown-events"}}
+{"id": 42, "path": "/logout", "status": 500, "bytes": 3859}
+{"index": {"_index": "bytown-events"}}
+{"id": 43, "path": "/logout", "status": 200, "bytes": 171}
+{"index": {"_index": "bytown-events"}}
+{"id": 44, "path": "/logout", "status": 500, "bytes": 2208}
+{"index": {"_index": "bytown-events"}}
+{"id": 45, "path": "/api/alerts", "status": 404, "bytes": 3408}
+{"index": {"_index": "bytown-events"}}
+{"id": 46, "path": "/api/alerts", "status": 301, "bytes": 4674}
+{"index": {"_index": "bytown-events"}}
+{"id": 47, "path": "/api/alerts", "status": 500, "bytes": 3502}
+{"index": {"_index": "bytown-events"}}
+{"id": 48, "path": "/index.html", "status": 200, "bytes": 1510}
+{"index": {"_index": "bytown-events"}}
+{"id": 49, "path": "/index.html", "status": 200, "bytes": 2532}
+{"index": {"_index": "bytown-events"}}
+{"id": 50, "path": "/api/alerts", "status": 200, "bytes": 867}
+{"index": {"_index": "bytown-events"}}
+{"id": 51, "path": "/api/devices", "status": 500, "bytes": 4524}
+{"index": {"_index": "bytown-events"}}
+{"id": 52, "path": "/index.html", "status": 500, "bytes": 4390}
+{"index": {"_index": "bytown-events"}}
+{"id": 53, "path": "/index.html", "status": 200, "bytes": 2248}
+{"index": {"_index": "bytown-events"}}
+{"id": 54, "path": "/login", "status": 200, "bytes": 4788}
+{"index": {"_index": "bytown-events"}}
+{"id": 55, "path": "/index.html", "status": 200, "bytes": 2558}
+{"index": {"_index": "bytown-events"}}
+{"id": 56, "path": "/login", "status": 301, "bytes": 3162}
+{"index": {"_index": "bytown-events"}}
+{"id": 57, "path": "/login", "status": 200, "bytes": 2791}
+{"index": {"_index": "bytown-events"}}
+{"id": 58, "path": "/login", "status": 301, "bytes": 2284}
+{"index": {"_index": "bytown-events"}}
+{"id": 59, "path": "/api/devices", "status": 404, "bytes": 1499}
+{"index": {"_index": "bytown-events"}}
+{"id": 60, "path": "/api/alerts", "status": 404, "bytes": 3441}
+{"index": {"_index": "bytown-events"}}
+{"id": 61, "path": "/logout", "status": 200, "bytes": 4375}
+{"index": {"_index": "bytown-events"}}
+{"id": 62, "path": "/login", "status": 200, "bytes": 3658}
+{"index": {"_index": "bytown-events"}}
+{"id": 63, "path": "/login", "status": 301, "bytes": 2199}
+{"index": {"_index": "bytown-events"}}
+{"id": 64, "path": "/api/alerts", "status": 200, "bytes": 834}
+{"index": {"_index": "bytown-events"}}
+{"id": 65, "path": "/index.html", "status": 200, "bytes": 1429}
+{"index": {"_index": "bytown-events"}}
+{"id": 66, "path": "/api/devices", "status": 200, "bytes": 3686}
+{"index": {"_index": "bytown-events"}}
+{"id": 67, "path": "/login", "status": 200, "bytes": 2780}
+{"index": {"_index": "bytown-events"}}
+{"id": 68, "path": "/api/devices", "status": 500, "bytes": 4668}
+{"index": {"_index": "bytown-events"}}
+{"id": 69, "path": "/api/alerts", "status": 301, "bytes": 4791}
+{"index": {"_index": "bytown-events"}}
+{"id": 70, "path": "/login", "status": 200, "bytes": 720}
+{"index": {"_index": "bytown-events"}}
+{"id": 71, "path": "/api/alerts", "status": 500, "bytes": 2683}
+{"index": {"_index": "bytown-events"}}
+{"id": 72, "path": "/index.html", "status": 500, "bytes": 866}
+{"index": {"_index": "bytown-events"}}
+{"id": 73, "path": "/index.html", "status": 200, "bytes": 4515}
+{"index": {"_index": "bytown-events"}}
+{"id": 74, "path": "/api/alerts", "status": 301, "bytes": 4252}
+{"index": {"_index": "bytown-events"}}
+{"id": 75, "path": "/api/alerts", "status": 500, "bytes": 3402}
+{"index": {"_index": "bytown-events"}}
+{"id": 76, "path": "/api/devices", "status": 200, "bytes": 268}
+{"index": {"_index": "bytown-events"}}
+{"id": 77, "path": "/logout", "status": 404, "bytes": 1659}

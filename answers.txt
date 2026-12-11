@@ -1,0 +1,2 @@
+Q1: Setting max_check_attempts to 1 is fine in this lab because we want immediate state changes without waiting through retries, whereas in production it causes noisy false alerts from brief network hiccups or transient load spikes.
+Q2: Only the bytown-target-18 web server container was stopped, which shows that a single root-cause outage can trigger multiple dependent alerts at once and why dependency awareness or alert grouping matters in monitoring.
